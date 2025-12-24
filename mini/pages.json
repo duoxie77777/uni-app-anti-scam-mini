@@ -1,0 +1,207 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": ""
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/register/register",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "pages/elder/home/home",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/elder/knowledge/knowledge",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "防诈知识"
+			}
+		},
+		{
+			"path": "pages/elder/knowledge/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "知识详情"
+			}
+		},
+		{
+			"path": "pages/elder/cases/cases",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "骗局案例"
+			}
+		},
+		{
+			"path": "pages/elder/cases/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "案例详情"
+			}
+		},
+		{
+			"path": "pages/elder/test/test",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "防诈自测"
+			}
+		},
+		{
+			"path": "pages/elder/phones/phones",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "常用电话"
+			}
+		},
+		{
+			"path": "pages/elder/profile/profile",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/elder/recommend/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "子女推荐"
+			}
+		},
+		{
+			"path": "pages/family/home/home",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/family/home/reminders",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "防诈提醒"
+			}
+		},
+		{
+			"path": "pages/family/elders/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的家人"
+			}
+		},
+		{
+			"path": "pages/family/elders/bind",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "绑定老人"
+			}
+		},
+		{
+			"path": "pages/family/elders/detail",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "家人详情"
+			}
+		},
+		{
+			"path": "pages/family/recommend/select",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "选择文章"
+			}
+		},
+		{
+			"path": "pages/family/recommend/history",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "推荐记录"
+			}
+		},
+		{
+			"path": "pages/family/profile/profile",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/admin/dashboard/dashboard",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "管理后台"
+			}
+		},
+		{
+			"path": "pages/admin/users/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "用户管理"
+			}
+		},
+		{
+			"path": "pages/admin/stats/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "数据统计"
+			}
+		},
+		{
+			"path": "pages/admin/help/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "求助管理"
+			}
+		},
+		{
+			"path": "pages/admin/knowledge/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "知识审核"
+			}
+		},
+		{
+			"path": "pages/admin/community/list",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "社区管理"
+			}
+		},
+		{
+			"path": "pages/admin/settings/index",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "系统设置"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "防诈卫士",
+		"navigationBarBackgroundColor": "#2196F3",
+		"backgroundColor": "#F5F5F5"
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^elder-(.*)": "@/components/elder-$1/elder-$1.vue",
+			"^sos-button": "@/components/sos-button/sos-button.vue"
+		}
+	},
+	"uniIdRouter": {}
+}
